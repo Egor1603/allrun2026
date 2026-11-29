@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:08:15Z",
+  "updated": "2026-11-29T15:27:21Z",
   "events": [
     {
       "date": "2026-11-14",
@@ -2440,6 +2440,16 @@
       "type": "road",
       "url": "https://krasmarafon.ru/",
       "id": 329
+    },
+    {
+      "date": "2026-12-12",
+      "name": "November/28/23/ad301e7f-abf2-4816-987c-2a35fbe2e2f4.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 341
     },
     {
       "id": 110,
