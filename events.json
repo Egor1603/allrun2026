@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:06:48Z",
+  "updated": "2026-11-30T18:59:01Z",
   "events": [
     {
       "date": "2026-11-14",
@@ -2670,6 +2670,16 @@
       "type": "road",
       "url": "https://sib-events.ru/reg/medovyy-zabeg-2027/",
       "id": 321
+    },
+    {
+      "date": "2027-05-15",
+      "name": "Эстафета по Садовому кольцу",
+      "city": "Москва",
+      "region": "Москва",
+      "distances": "15 км, эстафета",
+      "type": "road",
+      "url": "https://gardenring.runc.run/",
+      "id": 342
     },
     {
       "date": "2027-05-16",
