@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:40:47Z",
+  "updated": "2026-12-02T01:59:41Z",
   "events": [
     {
       "date": "2026-11-14",
@@ -2460,6 +2460,16 @@
       "distances": "5 км, 10 км, 21 км, 42 км, 63 км",
       "type": "road",
       "url": "https://reg.russiarunning.com/event/SosnovkaGoat"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "December/01/23/56358fc5-378e-4910-a5b2-6415d6652187.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 343
     },
     {
       "date": "2026-12-15",
