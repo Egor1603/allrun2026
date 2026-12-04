@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:08:45Z",
+  "updated": "2026-12-04T14:41:43Z",
   "events": [
     {
       "date": "2026-11-14",
@@ -2510,6 +2510,16 @@
       "distances": "5 км, 10 км",
       "type": "road",
       "url": "https://reg.russiarunning.com/event/ROZhDESTVENSKIYZABEG2026"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Томский марафон",
+      "city": "Томск",
+      "region": "Томская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://tomskmarathon.ru/",
+      "id": 344
     },
     {
       "date": "2027-02-13",
