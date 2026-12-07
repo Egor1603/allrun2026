@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-06T22:21:17Z",
+  "updated": "2026-12-07T19:04:43Z",
   "events": [
+    {
+      "id": 43,
+      "date": "2026-12-06",
+      "name": "Зимний полумарафон «Европа-Азия»",
+      "city": "Екатеринбург",
+      "region": "Свердловская область",
+      "distances": "7 км, 21,1 км, детский",
+      "type": "road",
+      "url": "https://ea-m.org/winterhalfmarathon-2026"
+    },
+    {
+      "id": 130,
+      "date": "2026-12-06",
+      "name": "Фестиваль «Майская гора»",
+      "city": "Ульяновск",
+      "region": "Ульяновская область",
+      "distances": "1,8 км, 5 км, 10 км, 16 км, 50 км",
+      "type": "trail",
+      "url": "https://reg.russiarunning.com/event/VYubileynyyFestivalsportaiotdykhaMayskayagora2026"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Старт Красноярск",
+      "city": "Красноярск",
+      "region": "Красноярский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://krasmarafon.ru/",
+      "id": 329
+    },
     {
       "date": "2026-12-05",
       "name": "Краевые соревнования по лыжным гонкам Открытие Зимнего сезона",
@@ -2412,36 +2442,6 @@
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
     },
     {
-      "id": 43,
-      "date": "2026-12-06",
-      "name": "Зимний полумарафон «Европа-Азия»",
-      "city": "Екатеринбург",
-      "region": "Свердловская область",
-      "distances": "7 км, 21,1 км, детский",
-      "type": "road",
-      "url": "https://ea-m.org/winterhalfmarathon-2026"
-    },
-    {
-      "id": 130,
-      "date": "2026-12-06",
-      "name": "Фестиваль «Майская гора»",
-      "city": "Ульяновск",
-      "region": "Ульяновская область",
-      "distances": "1,8 км, 5 км, 10 км, 16 км, 50 км",
-      "type": "trail",
-      "url": "https://reg.russiarunning.com/event/VYubileynyyFestivalsportaiotdykhaMayskayagora2026"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Старт Красноярск",
-      "city": "Красноярск",
-      "region": "Красноярский край",
-      "distances": "",
-      "type": "road",
-      "url": "https://krasmarafon.ru/",
-      "id": 329
-    },
-    {
       "date": "2026-12-12",
       "name": "November/28/23/ad301e7f-abf2-4816-987c-2a35fbe2e2f4.jpg alt=",
       "city": "Новосибирск",
@@ -2450,6 +2450,16 @@
       "type": "road",
       "url": "https://sportsauce.ru/starts/",
       "id": 341
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Контрольная по беговым лыжам 2026 12.12.2026 // Алтайский кра",
+      "city": "Алтайский край",
+      "region": "Алтайский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://sib-events.ru/reg/control-ski-2026/",
+      "id": 346
     },
     {
       "id": 110,
