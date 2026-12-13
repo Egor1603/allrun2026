@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-12T21:59:59Z",
+  "updated": "2026-12-13T05:54:57Z",
   "events": [
+    {
+      "date": "2026-12-12",
+      "name": "November/28/23/ad301e7f-abf2-4816-987c-2a35fbe2e2f4.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 341
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Контрольная по беговым лыжам 2026 12.12.2026 // Алтайский кра",
+      "city": "Алтайский край",
+      "region": "Алтайский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://sib-events.ru/reg/control-ski-2026/",
+      "id": 346
+    },
     {
       "id": 43,
       "date": "2026-12-06",
@@ -2440,26 +2460,6 @@
       "distances": "",
       "type": "road",
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "November/28/23/ad301e7f-abf2-4816-987c-2a35fbe2e2f4.jpg alt=",
-      "city": "Новосибирск",
-      "region": "Новосибирская область",
-      "distances": "",
-      "type": "road",
-      "url": "https://sportsauce.ru/starts/",
-      "id": 341
-    },
-    {
-      "date": "2026-12-12",
-      "name": "Контрольная по беговым лыжам 2026 12.12.2026 // Алтайский кра",
-      "city": "Алтайский край",
-      "region": "Алтайский край",
-      "distances": "",
-      "type": "road",
-      "url": "https://sib-events.ru/reg/control-ski-2026/",
-      "id": 346
     },
     {
       "id": 110,
