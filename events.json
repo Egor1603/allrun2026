@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-13T21:18:47Z",
+  "updated": "2026-12-14T05:33:01Z",
   "events": [
+    {
+      "id": 110,
+      "date": "2026-12-13",
+      "name": "Новогодний марафон Sosnovka Goat",
+      "city": "Санкт-Петербург",
+      "region": "Санкт-Петербург",
+      "distances": "5 км, 10 км, 21 км, 42 км, 63 км",
+      "type": "road",
+      "url": "https://reg.russiarunning.com/event/SosnovkaGoat"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "December/01/23/56358fc5-378e-4910-a5b2-6415d6652187.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 343
+    },
     {
       "date": "2026-12-12",
       "name": "November/28/23/ad301e7f-abf2-4816-987c-2a35fbe2e2f4.jpg alt=",
@@ -2460,26 +2480,6 @@
       "distances": "",
       "type": "road",
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
-    },
-    {
-      "id": 110,
-      "date": "2026-12-13",
-      "name": "Новогодний марафон Sosnovka Goat",
-      "city": "Санкт-Петербург",
-      "region": "Санкт-Петербург",
-      "distances": "5 км, 10 км, 21 км, 42 км, 63 км",
-      "type": "road",
-      "url": "https://reg.russiarunning.com/event/SosnovkaGoat"
-    },
-    {
-      "date": "2026-12-13",
-      "name": "December/01/23/56358fc5-378e-4910-a5b2-6415d6652187.jpg alt=",
-      "city": "Новосибирск",
-      "region": "Новосибирская область",
-      "distances": "",
-      "type": "road",
-      "url": "https://sportsauce.ru/starts/",
-      "id": 343
     },
     {
       "date": "2026-12-15",
