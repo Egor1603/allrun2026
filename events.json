@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:33:01Z",
+  "updated": "2026-12-15T01:22:41Z",
   "events": [
     {
       "id": 110,
@@ -2530,6 +2530,16 @@
       "distances": "5 км, 10 км",
       "type": "road",
       "url": "https://reg.russiarunning.com/event/ROZhDESTVENSKIYZABEG2026"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Старт Красноярск",
+      "city": "Красноярск",
+      "region": "Красноярский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://krasmarafon.ru/",
+      "id": 349
     },
     {
       "date": "2027-01-01",
