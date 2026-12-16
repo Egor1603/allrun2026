@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:23:25Z",
+  "updated": "2026-12-16T17:04:36Z",
   "events": [
     {
       "date": "2026-12-15",
@@ -2560,6 +2560,26 @@
       "type": "road",
       "url": "https://krasmarafon.ru/",
       "id": 347
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Открытые соревнования по лыжным гонкам Ночная гонка 2027 Лени",
+      "city": "Алтайский край",
+      "region": "Алтайский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://sib-events.ru/reg/lk-night-ski-2027/",
+      "id": 351
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Онлайн регистрация",
+      "city": "Алтайский край",
+      "region": "Алтайский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://sib-events.ru/reg/lk-night-ski-2027/",
+      "id": 352
     },
     {
       "date": "2027-02-13",
