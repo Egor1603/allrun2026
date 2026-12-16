@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15T11:58:35Z",
+  "updated": "2026-12-16T02:13:34Z",
   "events": [
+    {
+      "date": "2026-12-15",
+      "name": "Церемония награждения ТОП 100 спортсменов циклических видов с",
+      "city": "Алтайский край",
+      "region": "Алтайский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://sib-events.ru/reg/top-2026/",
+      "id": 328
+    },
     {
       "id": 110,
       "date": "2026-12-13",
@@ -2482,16 +2492,6 @@
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
     },
     {
-      "date": "2026-12-15",
-      "name": "Церемония награждения ТОП 100 спортсменов циклических видов с",
-      "city": "Алтайский край",
-      "region": "Алтайский край",
-      "distances": "",
-      "type": "road",
-      "url": "https://sib-events.ru/reg/top-2026/",
-      "id": 328
-    },
-    {
       "date": "2026-12-19",
       "name": "December/01/23/56358fc5-378e-4910-a5b2-6415d6652187.jpg alt=",
       "city": "Новосибирск",
@@ -2660,6 +2660,16 @@
       "type": "road",
       "url": "https://sib-events.ru/reg/altai-polumarafon-2027/",
       "id": 338
+    },
+    {
+      "date": "2027-04-17",
+      "name": "Ночной апрель 2027 17.04.2027 // Алтайский край",
+      "city": "Алтайский край",
+      "region": "Алтайский край",
+      "distances": "",
+      "type": "road",
+      "url": "https://sib-events.ru/reg/night-april-2027/",
+      "id": 350
     },
     {
       "date": "2027-04-25",
