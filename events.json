@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-19T19:07:12Z",
+  "updated": "2026-12-20T11:58:48Z",
   "events": [
+    {
+      "date": "2026-12-19",
+      "name": "December/01/23/56358fc5-378e-4910-a5b2-6415d6652187.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 348
+    },
     {
       "date": "2026-12-15",
       "name": "Церемония награждения ТОП 100 спортсменов циклических видов с",
@@ -2490,16 +2500,6 @@
       "distances": "",
       "type": "road",
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
-    },
-    {
-      "date": "2026-12-19",
-      "name": "December/01/23/56358fc5-378e-4910-a5b2-6415d6652187.jpg alt=",
-      "city": "Новосибирск",
-      "region": "Новосибирская область",
-      "distances": "",
-      "type": "road",
-      "url": "https://sportsauce.ru/starts/",
-      "id": 348
     },
     {
       "date": "2026-12-20",
