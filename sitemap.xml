@@ -16,17 +16,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://allrunrus.ru/novosibirsk/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://allrunrus.ru/moskva/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://allrunrus.ru/tomsk/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://allrunrus.ru/rossiya/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://allrunrus.ru/novosibirsk/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-20T19:12:02Z",
+  "updated": "2026-12-21T14:54:37Z",
   "events": [
+    {
+      "date": "2026-12-20",
+      "name": "Mad Fox Ultra",
+      "city": "Переславль-Залесский",
+      "region": "Ярославская область",
+      "distances": "10 км, 40 км, 100 миль",
+      "type": "trail",
+      "url": "https://goldenultra.ru/madfox/",
+      "id": 241
+    },
+    {
+      "date": "2026-12-20",
+      "name": "November/06/06/ffc48f07-e9b3-4b3e-8f67-68a039c2fb63.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 332
+    },
     {
       "date": "2026-12-19",
       "name": "December/01/23/56358fc5-378e-4910-a5b2-6415d6652187.jpg alt=",
@@ -2502,26 +2522,6 @@
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
     },
     {
-      "date": "2026-12-20",
-      "name": "Mad Fox Ultra",
-      "city": "Переславль-Залесский",
-      "region": "Ярославская область",
-      "distances": "10 км, 40 км, 100 миль",
-      "type": "trail",
-      "url": "https://goldenultra.ru/madfox/",
-      "id": 241
-    },
-    {
-      "date": "2026-12-20",
-      "name": "November/06/06/ffc48f07-e9b3-4b3e-8f67-68a039c2fb63.jpg alt=",
-      "city": "Новосибирск",
-      "region": "Новосибирская область",
-      "distances": "",
-      "type": "road",
-      "url": "https://sportsauce.ru/starts/",
-      "id": 332
-    },
-    {
       "id": 177,
       "date": "2026-12-26",
       "name": "Рождественский забег",
@@ -2552,6 +2552,16 @@
       "id": 344
     },
     {
+      "date": "2027-01-01",
+      "name": "Трейл",
+      "city": "Россия",
+      "region": "",
+      "distances": "",
+      "type": "trail",
+      "url": "https://myrace.info/",
+      "id": 355
+    },
+    {
       "date": "2027-01-07",
       "name": "Старт Красноярск",
       "city": "Красноярск",
@@ -2560,6 +2570,16 @@
       "type": "road",
       "url": "https://krasmarafon.ru/",
       "id": 347
+    },
+    {
+      "date": "2027-01-09",
+      "name": "Трейл",
+      "city": "Россия",
+      "region": "",
+      "distances": "",
+      "type": "trail",
+      "url": "https://myrace.info/",
+      "id": 357
     },
     {
       "date": "2027-01-16",
@@ -2610,6 +2630,16 @@
       "type": "road",
       "url": "https://sib-events.ru/reg/zhilino-2027/",
       "id": 340
+    },
+    {
+      "date": "2027-02-25",
+      "name": "Трейл",
+      "city": "Россия",
+      "region": "",
+      "distances": "",
+      "type": "trail",
+      "url": "https://myrace.info/",
+      "id": 356
     },
     {
       "id": 55,
