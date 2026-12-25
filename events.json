@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:35:15Z",
+  "updated": "2026-12-25T13:33:41Z",
   "events": [
     {
       "date": "2026-12-20",
@@ -2590,6 +2590,16 @@
       "type": "trail",
       "url": "https://myrace.info/",
       "id": 357
+    },
+    {
+      "date": "2027-01-10",
+      "name": "December/02/02/ffc318d8-5791-44d8-a19c-eae6dfb1737d.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 359
     },
     {
       "date": "2027-01-16",
