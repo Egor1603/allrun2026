@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-26T19:22:31Z",
+  "updated": "2026-12-27T13:04:14Z",
   "events": [
+    {
+      "id": 177,
+      "date": "2026-12-26",
+      "name": "Рождественский забег",
+      "city": "Москва",
+      "region": "Москва",
+      "distances": "5 км, 10 км",
+      "type": "road",
+      "url": "https://reg.russiarunning.com/event/ROZhDESTVENSKIYZABEG2026"
+    },
     {
       "date": "2026-12-20",
       "name": "Mad Fox Ultra",
@@ -2520,16 +2530,6 @@
       "distances": "",
       "type": "road",
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
-    },
-    {
-      "id": 177,
-      "date": "2026-12-26",
-      "name": "Рождественский забег",
-      "city": "Москва",
-      "region": "Москва",
-      "distances": "5 км, 10 км",
-      "type": "road",
-      "url": "https://reg.russiarunning.com/event/ROZhDESTVENSKIYZABEG2026"
     },
     {
       "date": "2026-12-30",
