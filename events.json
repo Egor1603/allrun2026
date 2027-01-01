@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-31T21:20:42Z",
+  "updated": "2027-01-01T14:51:59Z",
   "events": [
+    {
+      "date": "2026-12-31",
+      "name": "December/14/22/55401870-afd2-4ab9-ae17-aa211a3ba4f9.jpg alt=",
+      "city": "Новосибирск",
+      "region": "Новосибирская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://sportsauce.ru/starts/",
+      "id": 358
+    },
     {
       "date": "2026-12-30",
       "name": "Старт Красноярск",
@@ -2540,16 +2550,6 @@
       "distances": "",
       "type": "road",
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
-    },
-    {
-      "date": "2026-12-31",
-      "name": "December/14/22/55401870-afd2-4ab9-ae17-aa211a3ba4f9.jpg alt=",
-      "city": "Новосибирск",
-      "region": "Новосибирская область",
-      "distances": "",
-      "type": "road",
-      "url": "https://sportsauce.ru/starts/",
-      "id": 358
     },
     {
       "date": "2027-01-01",
