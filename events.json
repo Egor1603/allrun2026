@@ -1,6 +1,26 @@
 {
-  "updated": "2027-01-01T21:43:16Z",
+  "updated": "2027-01-02T13:31:24Z",
   "events": [
+    {
+      "date": "2027-01-01",
+      "name": "Томский марафон",
+      "city": "Томск",
+      "region": "Томская область",
+      "distances": "",
+      "type": "road",
+      "url": "https://tomskmarathon.ru/",
+      "id": 344
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Трейл",
+      "city": "Россия",
+      "region": "",
+      "distances": "",
+      "type": "trail",
+      "url": "https://myrace.info/",
+      "id": 355
+    },
     {
       "date": "2026-12-31",
       "name": "December/14/22/55401870-afd2-4ab9-ae17-aa211a3ba4f9.jpg alt=",
@@ -2550,26 +2570,6 @@
       "distances": "",
       "type": "road",
       "url": "https://sib-events.ru/reg/mir-trud-beg-2026/"
-    },
-    {
-      "date": "2027-01-01",
-      "name": "Томский марафон",
-      "city": "Томск",
-      "region": "Томская область",
-      "distances": "",
-      "type": "road",
-      "url": "https://tomskmarathon.ru/",
-      "id": 344
-    },
-    {
-      "date": "2027-01-01",
-      "name": "Трейл",
-      "city": "Россия",
-      "region": "",
-      "distances": "",
-      "type": "trail",
-      "url": "https://myrace.info/",
-      "id": 355
     },
     {
       "date": "2027-01-07",
